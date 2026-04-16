@@ -1,0 +1,19 @@
+# Spark Dating App
+
+A lightweight rebuilt dating app prototype with swipe-style like/pass interactions, profile cards, and a simple match list.
+
+## Run locally
+
+Because the project is static HTML/CSS/JavaScript, you can open `index.html` directly in a browser or serve it with any static server.
+
+Example with Python:
+
+```bash
+python3 -m http.server 4173
+```
+
+Then visit <http://localhost:4173>.
+
+## Binary files policy
+
+This rebuild intentionally uses only text files (`.html`, `.css`, `.js`, `.md`) so the repository contains no binary assets.
