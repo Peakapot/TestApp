@@ -1,6 +1,11 @@
 # McArthy & Sons Dating App
 
-A lightweight rebuilt dating app prototype with swipe-style like/pass interactions, profile cards, and a simple match list.
+A lightweight dating app prototype with:
+
+- Swipe-style like/pass interactions.
+- AI-generated profile images for matches.
+- Sign-up form stored in `localStorage`.
+- Search filters by distance, age range, sex, and interests.
 
 ## Run locally
 
