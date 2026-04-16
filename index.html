@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spark — Dating App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="app-header">
+        <h1>Spark</h1>
+        <p>Find meaningful matches with thoughtful prompts.</p>
+      </header>
+
+      <section class="card" aria-live="polite">
+        <div class="card-media" id="profileGradient" role="img" aria-label="Profile illustration"></div>
+        <div class="card-content">
+          <h2 id="profileName"></h2>
+          <p class="meta" id="profileMeta"></p>
+          <p id="profileBio"></p>
+
+          <h3>Shared vibes</h3>
+          <ul id="profileTags" class="tag-list"></ul>
+        </div>
+      </section>
+
+      <section class="actions">
+        <button id="passBtn" class="ghost">Pass</button>
+        <button id="likeBtn" class="solid">Like</button>
+      </section>
+
+      <section class="matches">
+        <h2>Today’s matches</h2>
+        <p id="matchCount">No matches yet.</p>
+        <ul id="matchList"></ul>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
