@@ -1,4 +1,4 @@
-# Spark Dating App
+# McArthy & Sons Dating App
 
 A lightweight rebuilt dating app prototype with swipe-style like/pass interactions, profile cards, and a simple match list.
 
