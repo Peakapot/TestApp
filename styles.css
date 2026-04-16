@@ -21,7 +21,7 @@ body {
 }
 
 .app-shell {
-  max-width: 460px;
+  max-width: 540px;
   margin: 0 auto;
   min-height: 100vh;
   padding: 1.25rem;
@@ -41,16 +41,57 @@ body {
 }
 
 .card,
-.matches {
+.matches,
+.panel {
   background: var(--panel);
   border: 1px solid var(--border);
   border-radius: 18px;
   box-shadow: 0 16px 40px -28px rgba(91, 33, 182, 0.45);
 }
 
+.panel {
+  padding: 1rem;
+}
+
+.panel h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.25rem;
+}
+
+.signup-form,
+.search-grid {
+  display: grid;
+  gap: 0.7rem;
+}
+
+label {
+  display: grid;
+  gap: 0.3rem;
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+input,
+select {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.6rem 0.65rem;
+  font: inherit;
+}
+
+.status {
+  margin: 0.8rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
 .card-media {
-  min-height: 180px;
+  width: 100%;
+  min-height: 220px;
+  max-height: 260px;
+  object-fit: cover;
   border-radius: 16px 16px 0 0;
+  background: linear-gradient(125deg, #334155, #94a3b8);
 }
 
 .card-content {
@@ -113,6 +154,11 @@ button.solid {
 
 button:hover {
   transform: translateY(-1px);
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
 }
 
 .matches {

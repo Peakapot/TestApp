@@ -13,8 +13,63 @@
         <p>Find meaningful matches with thoughtful prompts.</p>
       </header>
 
+      <section class="panel signup-panel">
+        <h2>Create your account</h2>
+        <form id="signupForm" class="signup-form" novalidate>
+          <label>
+            Name
+            <input type="text" id="signupName" required minlength="2" placeholder="Enter your first name" />
+          </label>
+          <label>
+            Email
+            <input type="email" id="signupEmail" required placeholder="you@example.com" />
+          </label>
+          <label>
+            Password
+            <input type="password" id="signupPassword" required minlength="8" placeholder="At least 8 characters" />
+          </label>
+          <button type="submit" class="solid">Sign up</button>
+        </form>
+        <p id="signupStatus" class="status" aria-live="polite">No account created yet.</p>
+      </section>
+
+      <section class="panel filter-panel">
+        <h2>Search matches</h2>
+        <form id="searchForm" class="search-grid">
+          <label>
+            Max distance (mi)
+            <input type="number" id="distanceFilter" min="1" value="100" />
+          </label>
+          <label>
+            Age min
+            <input type="number" id="ageMinFilter" min="18" value="18" />
+          </label>
+          <label>
+            Age max
+            <input type="number" id="ageMaxFilter" min="18" value="99" />
+          </label>
+          <label>
+            Sex
+            <select id="sexFilter">
+              <option value="all">Any</option>
+              <option value="woman">Woman</option>
+              <option value="man">Man</option>
+              <option value="non-binary">Non-binary</option>
+            </select>
+          </label>
+          <label>
+            Interest
+            <select id="interestFilter">
+              <option value="all">Any</option>
+            </select>
+          </label>
+          <button type="submit" class="ghost">Apply search</button>
+        </form>
+        <p id="searchStatus" class="status" aria-live="polite"></p>
+      </section>
+
       <section class="card" aria-live="polite">
-        <div class="card-media" id="profileGradient" role="img" aria-label="Profile illustration"></div>
+        <img class="card-media" id="profileImage" alt="AI-generated profile portrait" />
         <div class="card-content">
           <h2 id="profileName"></h2>
           <p class="meta" id="profileMeta"></p>
